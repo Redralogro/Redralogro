@@ -1,6 +1,6 @@
 # Long Vu (Vũ Đức Long) — AI Engineer & Researcher
 
-🏢 Technical Leader @ FPT Software Autocoding Team  
+🏢 Technical Leader @ FPT Software Agentic Coding Team  
 🎓 Applied Mathematics & Informatics @ HUST
 📍 Hanoi, Vietnam | 📧 longvdairesearch@gmail.com  
 🔗 [LinkedIn](https://www.linkedin.com/in/duclongvu2609/)
