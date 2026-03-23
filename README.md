@@ -22,7 +22,7 @@ Multi-agent AI systems · LLM reasoning & planning · Agentic workflows · Graph
 
 ## 💼 Experience
 
-**FPT Software** — Technical Leader, Autocoding Team *(Jun 2025 – Present)*  
+**FPT Software** — Technical Leader, Agentic Coding Team *(Jun 2025 – Present)*  
 AI application in software architectural design · AI tools for SDLC productivity
 
 **FPT Software** — AI/Math Engineer, Product Team *(Sep 2024 – Present)*  
